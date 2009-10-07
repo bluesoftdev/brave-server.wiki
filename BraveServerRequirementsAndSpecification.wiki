@@ -1,0 +1,13 @@
+#summary This is the Requirements and Specification document for the Brave Server.
+
+= Introduction =
+
+The Brave Server is a server environment that acts as an execution environment for various JEE and non-JEE technology components that need to be managed in a sever environment.  It will provide mechanisms for starting and stopping deployed components.  Deploying new versions of an application along side of existing applications without requiring a shutdown of the server.  It will manage dependencies, if desired, using the dependency information embedded in deployed components.
+
+= High Level Features =
+
+ * Support embedding of existing JEE components such as Tomcat, Jetty, Geranimo, GlassFish, and others.
+ * Support embedding of simple Pojo based deployments such as Spring based standalone applications.
+ * Support configurable isolation/sharing of dependent components.
+ * Support acquisition of dependencies based on embedded dependency information.
+
