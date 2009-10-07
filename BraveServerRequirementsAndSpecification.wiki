@@ -11,3 +11,6 @@ The Brave Server is a server environment that acts as an execution environment f
  * Support embedding of simple Pojo based deployments such as Spring based standalone applications.
  * Support configurable isolation/sharing of dependent components.
  * Support acquisition of dependencies based on embedded dependency information.
+ * Support starting and stopping services.
+ * Support indpendent deployment of JEE components and their applications ( EJB jars, WARs, etc ).
+ * 
