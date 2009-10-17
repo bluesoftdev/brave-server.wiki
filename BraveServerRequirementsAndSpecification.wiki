@@ -34,6 +34,7 @@ The Brave Server is a server environment that acts as an execution environment f
 =Milestone 1=
 
 || *Feature* || *Description* ||
+|| BraveApplicationArchiveSupport || Create a mechanism for loading and processing the contents of a BraveApplicationArchive ||
 || ServerManagementStart || Create a server management start sequence and define the plugin interfaces for adapting a server component. ||
 || ServerManagementStop || Create a server management stop sequence and extend the plugin interface specified in ServerManagementStart to stop server components. ||
 || PojoSupport || Write a plugin for the server management system defined by ServerManagementStart and ServerManagementStop that will run a Pojo application. ||
