@@ -1,3 +1,5 @@
 #summary Side Bar for Wiki Pages
 
  * [Home]
+ * Documentation
+   * [BraveServerRequirementsAndSpecification Requirements]
