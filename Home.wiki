@@ -7,4 +7,4 @@ This is the Wiki for the Brave Server Project.  In here you will find all the in
 
 = Documentation =
 
- * [RequirementsAndSpecification]
+ * [BraveServerRequirementsAndSpecification Requirements & Specification]
