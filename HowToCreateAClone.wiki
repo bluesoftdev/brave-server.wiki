@@ -10,7 +10,7 @@ and making their changes.  Normally this means, creating a clone locally.  But i
 push your changes so that the team can see them?  Google Code gives us a solution to this by allowing
 users to create new clones of an existing repository that is hosted at their site.  Then you can clone that
 repo locally and push your changes back to it.  It will then be accessible to the team and we can look at
-your contribution.  See [BraverServerContributorGuidelines The Contributor Guidelines] for information on how
+your contribution.  See [BraveServerContributorGuidelines The Contributor Guidelines] for information on how
 to design, code, and format your code.
 
 = How-To =
