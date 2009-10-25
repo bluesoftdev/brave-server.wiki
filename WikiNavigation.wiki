@@ -6,4 +6,4 @@
  * Contributing
    * [BraveServerDeveloperGuidelines Developer Guidelines]
 
- * [http://code.google.com/p/brave-server/w/list Wiki Documents]
+ * [http://code.google.com/p/brave-server/w/list Index]
