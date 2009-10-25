@@ -3,3 +3,5 @@
  * [Home]
  * Documentation
    * [BraveServerRequirementsAndSpecification Requirements]
+ * Contributing
+   * [BraveServerDeveloperGuidelines Developer Guidelines]
