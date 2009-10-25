@@ -4,6 +4,6 @@
  * Documentation
    * [BraveServerRequirementsAndSpecification Requirements]
  * Contributing
-   * [BraveServerDeveloperGuidelines Developer Guidelines]
+   * [BraveServerContributorGuidelines Contributor Guidelines]
 
  * [http://code.google.com/p/brave-server/w/list Index]
