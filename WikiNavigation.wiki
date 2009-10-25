@@ -5,3 +5,5 @@
    * [BraveServerRequirementsAndSpecification Requirements]
  * Contributing
    * [BraveServerDeveloperGuidelines Developer Guidelines]
+
+ * [http://code.google.com/p/brave-server/w/list Wiki Documents]
